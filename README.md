@@ -17,9 +17,9 @@ The database has four tables:
 
 ```mermaid
 erDiagram
-    CUSTOMERS ||--o{ ORDERS : 
-    ORDERS ||--|{ ITEMS_ORDER : 
-    BOOKS ||--o{ ITEMS_ORDER : 
+    CUSTOMERS ||--o{ ORDERS : places
+    ORDERS ||--|{ ITEMS_ORDER : contains
+    BOOKS ||--o{ ITEMS_ORDER : "appears in"
 
     CUSTOMERS {
         int customer_id PK
