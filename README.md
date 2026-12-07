@@ -89,3 +89,11 @@ Uses a CTE to calculate each customer's total, then a window function (`RANK() O
 ![Customer ranking](screenshots/q9_customers_ranking.png)
 
 Other queries in the file cover `LEFT JOIN ... IS NULL` (books never ordered, customers who never ordered), `GROUP BY` with `HAVING`, and a subquery (books priced above the average).
+
+## Skills Used
+
+MySQL: database design, primary and foreign keys, joins (inner, left, self), aggregation with GROUP BY, subqueries, CTEs and window functions.
+
+## What I Learned
+
+After completing the project I now have a better understanding of practical use of joins, subqueries, CTEs, window functions and how exactly I can design a small database based on my interests.
